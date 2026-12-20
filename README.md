@@ -12,7 +12,6 @@ Contact: iichelhadi@gmail.com
 
 ## License
 
-This repository is **not open source**.  
-Redistribution, modification, or reuse without permission is prohibited.
+Original material in this repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE) for details.
 
-Attribution is required in all derivative works or publications.
+This license applies to original material for which the copyright holder has licensing rights; third-party materials remain subject to their respective licenses.
